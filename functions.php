@@ -327,6 +327,89 @@ add_filter( 'wpcf7_autop_or_not', '__return_false' );
  */
 add_filter( 'rocket_lrc_optimization', '__return_false', 999 );
 
+/**
+ * Whether the Angebote archive is currently hidden.
+ *
+ * HEADS UP: the Angebote archive is hidden on purpose from the backend, not by
+ * commenting out code. To bring it back, switch OFF
+ * Theme Options -> "Hide Angebot archive" (field: angebote_archive_disabled)
+ * and clear the WP Rocket cache. No code change is needed, here or anywhere
+ * else. Switching it on hides the archive, the single offers, the nav menu
+ * entries and the offers slider on the Zimmer archive, all at once.
+ *
+ * The field is named "disabled" so that a missing value leaves the archive
+ * visible: deploying this code before the field exists cannot take the page
+ * down by accident.
+ */
+function az_angebot_archive_is_hidden() {
+	static $hidden = null;
+
+	if ( null === $hidden ) :
+		$hidden = function_exists( 'get_field' ) && (bool) get_field( 'angebote_archive_disabled', 'option' );
+	endif;
+
+	return $hidden;
+}
+
+/**
+ * Redirect the Angebote archive and its single offers while they are hidden.
+ *
+ * A 302 is used on purpose, so the URLs keep responding instead of returning a
+ * 404. home_url() is language aware, so visitors stay in their own language.
+ */
+function az_maybe_disable_angebot_archive() {
+	if ( is_admin() ) :
+		return;
+	endif;
+
+	if ( ! is_post_type_archive( 'angebot' ) && ! is_singular( 'angebot' ) ) :
+		return;
+	endif;
+
+	if ( ! az_angebot_archive_is_hidden() ) :
+		return;
+	endif;
+
+	wp_safe_redirect( home_url( '/' ), 302 );
+	exit;
+}
+
+add_action( 'template_redirect', 'az_maybe_disable_angebot_archive' );
+
+/**
+ * Remove Angebote entries from every nav menu while the archive is hidden.
+ *
+ * Covers archive links, links to single offers and plain custom links pointing
+ * at the archive URL. Child items of a removed entry are dropped with it.
+ */
+function az_filter_angebot_menu_items( $items ) {
+	if ( ! az_angebot_archive_is_hidden() ) :
+		return $items;
+	endif;
+
+	$archive_path = wp_parse_url( (string) get_post_type_archive_link( 'angebot' ), PHP_URL_PATH );
+	$removed      = array();
+
+	foreach ( $items as $key => $item ) :
+		$is_angebot = in_array( $item->type, array( 'post_type', 'post_type_archive' ), true )
+			&& 'angebot' === $item->object;
+
+		if ( ! $is_angebot && 'custom' === $item->type && $archive_path ) :
+			$item_path  = wp_parse_url( (string) $item->url, PHP_URL_PATH );
+			$is_angebot = $item_path && untrailingslashit( $item_path ) === untrailingslashit( $archive_path );
+		endif;
+
+		if ( $is_angebot || in_array( (string) $item->menu_item_parent, $removed, true ) ) :
+			$removed[] = (string) $item->ID;
+			unset( $items[ $key ] );
+		endif;
+	endforeach;
+
+	return $items;
+}
+
+add_filter( 'wp_nav_menu_objects', 'az_filter_angebot_menu_items' );
+
 
 /**
  * Create a customized options page and store the data in a variable for later use

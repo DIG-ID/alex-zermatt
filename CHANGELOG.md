@@ -5,6 +5,29 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-11-27
+
+### Added
+
+- A "Hide Angebot archive" switch in Theme Options that takes the Angebote
+  section off the public site in one go: the archive, the individual offers,
+  the navigation entries and the offers slider on the rooms archive all
+  disappear together, and come back by switching it off again. No code change
+  is needed either way. While hidden, the URLs redirect to the home page of the
+  visitor's language instead of returning a "page not found".
+
+### Changed
+
+- The Activities and Angebote archives now show the winter slider before the
+  summer one.
+
+### Fixed
+
+- The Events and News lists in the WordPress admin no longer stop at 4 and 9
+  entries respectively, which made it look as though posts were missing. The
+  rule that paginates these archives on the public site was also being applied
+  to the admin.
+
 ## [1.0.0] - 2026-09-22
 
 ### Added

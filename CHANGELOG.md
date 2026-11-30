@@ -5,6 +5,23 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-11-30
+
+### Added
+
+- A "Zermatt Unplugged Package 2027" section on the home page, between the
+  Kultur section and the Alex Museum block. It holds a full-width image, the
+  package dates, a title, a short description and a link, all editable from the
+  home page's own fields, and it fades in on scroll like the sections around
+  it. On tablet and mobile it follows the same layout as the Seminare section
+  on the Stay page.
+
+### Changed
+
+- Development-only files (notes, build configuration, lint script) are no
+  longer included in the package that gets installed on the server. They stay
+  in the repository.
+
 ## [1.1.0] - 2026-11-27
 
 ### Added

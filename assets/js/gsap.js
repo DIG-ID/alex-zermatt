@@ -183,6 +183,25 @@ $(function() {
       .from(".section-kulture .text-body", { ...defaultitemcfg })
       .from(".section-kulture .btn-wrapper", { ...defaultitemcfg });
 
+    //Section Zermatt Unplugged
+    let unpluggedtl = gsap.timeline({
+      scrollTrigger: {
+        trigger: ".section-unplugged",
+        start: defaultCfg.defaultStart,
+        end: defaultCfg.defaultEnd,
+        scrub: defaultCfg.scrubSpeed,
+        //markers: true,
+        toggleActions: defaultCfg.defaultActions
+      },
+      defaults: { duration: defaultCfg.animDuration },
+    });
+    unpluggedtl
+      .from(".section-unplugged img", { ...defaultitemcfg })
+      .from(".section-unplugged .unplugged-date", { ...defaultitemcfg })
+      .from(".section-unplugged .title-xl", { ...defaultitemcfg })
+      .from(".section-unplugged .text-body", { ...defaultitemcfg })
+      .from(".section-unplugged .btn-wrapper", { ...defaultitemcfg });
+
     //Section Box Teasers
     let boxteaserstl = gsap.timeline({
       scrollTrigger: {

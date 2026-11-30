@@ -4,6 +4,12 @@
     @apply inline-block font-serif font-light text-sm md:text-base xl:text-xl text-white leading-normal tracking-[1.54px] uppercase transition-all duration-75
   &:hover
     @apply text-gold
+  // The arrow deliberately overflows the button box: it sticks out ~56px to the
+  // right (-right-14) and its line is drawn flush with the bottom edge of the
+  // 14px box. Any ancestor that clips (overflow-hidden, content-visibility)
+  // will shave it off, usually leaving only the hook. When placing one of these
+  // buttons, give the section bottom PADDING rather than margin, and leave room
+  // to its right. See CLAUDE.md.
   &--arrow-right
     @apply relative
     &::after

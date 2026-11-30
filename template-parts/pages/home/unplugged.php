@@ -11,7 +11,7 @@
 			$size            = 'full';
 			$size_md         = 'angebote-slider-image';
 		?>
-		<div class="col-span-1 md:col-span-8 xl:col-span-8 col-start-1 xl:col-start-3 mb-10 md:mb-12 xl:mb-14 hidden md:block">
+		<div class="col-span-1 md:col-span-8 xl:col-span-8 col-start-1 xl:col-start-3 mb-10 md:mb-12 xl:mb-7 hidden md:block">
 			<?php
 			if ( $unplugged_image ) :
 				$image_args = array(

@@ -5,6 +5,15 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-09
+
+### Added
+
+- An optional button (e.g. "Tisch reservieren") under the intro text on the
+  Alex Grill, Le Jardin and Bodega Bacchus pages. It comes from a new
+  `intro_link` link field on each page and fades in with the rest of the
+  intro. While the field is empty the intro looks exactly as before.
+
 ## [1.2.1] - 2026-11-30
 
 ### Changed

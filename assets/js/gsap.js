@@ -76,8 +76,9 @@ $(function() {
   }
   
   // Create intro page timeline
-  function createIntroPageTimeline() {
-    let targets = gsap.utils.toArray([".section-intro img", ".section-intro .title-xl", ".section-intro .text-body"]);
+  // extraTargets: optional selectors appended to the stagger (e.g. an intro button on a single page)
+  function createIntroPageTimeline( extraTargets = [] ) {
+    let targets = gsap.utils.toArray([".section-intro img", ".section-intro .title-xl", ".section-intro .text-body", ...extraTargets]);
     imagesLoaded('.section-intro img', { background: true }, function() {
       return gsap.from(targets, { opacity: 0, y: introCfg.fadeDistance, autoAlpha: 0, duration: 0.7, stagger: 0.20 } )
     } );
@@ -478,7 +479,7 @@ $(function() {
    ****************************************/
   if ( $(".page-template-page-eat--drink-bacchus")[0] ) {
     //Section Intro
-    createIntroPageTimeline();
+    createIntroPageTimeline( [".section-intro .btn-wrapper"] );
 
     //Section The Space
     let hoursTargets = gsap.utils.toArray([".space-col .title-overline", ".space-col img", ".space-col p", ".space-col .menus-links"]);
@@ -690,7 +691,7 @@ $(function() {
    ****************************************/
   if ( $(".page-template-page-eat--drink-alex-grill")[0] ) {
     //Section Intro
-    createIntroPageTimeline();
+    createIntroPageTimeline( [".section-intro .btn-wrapper"] );
 
     //Section hours
     let hoursTargets = gsap.utils.toArray([".opening-hours .title-overline", ".opening-hours img", ".opening-hours p"]);
@@ -767,7 +768,7 @@ $(function() {
    ****************************************/
   if ( $(".page-template-page-eat--drink-le-jardin")[0] ) {
     //Section Intro
-    createIntroPageTimeline();
+    createIntroPageTimeline( [".section-intro .btn-wrapper"] );
 
     //Section Terrace
     let terraceTargets = gsap.utils.toArray([".section-sun-terrace .title-overline", ".section-sun-terrace img"]);

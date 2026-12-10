@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-10
+
+### Fixed
+
+- On the rooms page (/zimmer/), switching between rooms on tablet and mobile
+  no longer stacks the new room's text on top of the previous rooms' text.
+  Only the active room is now shown in the Zimmer and Suite sliders.
+
 ## [1.3.0] - 2026-12-09
 
 ### Added

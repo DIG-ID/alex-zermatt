@@ -10,7 +10,7 @@
 		<div class="col-span-1 md:col-span-8 xl:col-span-7">
 			<img src="<?php echo get_the_post_thumbnail_url(); ?>" alt="<?php the_title(); ?>" class="h-[200px] md:h-[436px] xl:h-[603px] w-full object-cover wp-post-image">
 		</div>
-		<div class="col-span-1 md:col-span-4 xl:col-span-3 hidden md:block xl:hidden xl:h-[246px]">
+		<div class="col-span-1 md:col-span-4 xl:col-span-3 hidden md:block xl:hidden xl:h-[246px] fade-content">
 			<p class="text-body !font-bold !text-xl mb-7 mt-9"><?php the_field( 'overview_subtitle' ); ?></p>
 			<p class="text-body max-w-[345px] xl:max-w-[450px]"><?php the_field( 'overview_description' ); ?></p>
 		</div>

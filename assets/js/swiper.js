@@ -82,6 +82,11 @@ document.addEventListener("DOMContentLoaded", () => {
 			//rooms category - zimmer
 			var postsTabsSwiper = new Swiper('.swiper-tabs-container', {
 				effect: 'fade',
+				// Hide inactive slides completely: without crossFade Swiper leaves the previous
+				// slides at full opacity underneath, so their (transparent) text shows through.
+				fadeEffect: {
+					crossFade: true
+				},
 				pagination: {
 					el: '.swiper-tabs-pagination',
 					clickable: true,
@@ -117,6 +122,11 @@ document.addEventListener("DOMContentLoaded", () => {
 			//rooms category - Suite
 			var postsSuiteSwiper = new Swiper('.swiper-suite-container', {
 				effect: 'fade',
+				// Hide inactive slides completely: without crossFade Swiper leaves the previous
+				// slides at full opacity underneath, so their (transparent) text shows through.
+				fadeEffect: {
+					crossFade: true
+				},
 				pagination: {
 					el: '.swiper-suite-pagination',
 					clickable: true,

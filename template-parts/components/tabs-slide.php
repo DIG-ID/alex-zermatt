@@ -12,7 +12,7 @@
 		</div>
 		<div class="col-span-1 md:col-span-4 xl:col-span-3 hidden md:block xl:hidden xl:h-[246px] fade-content">
 			<p class="text-body !font-bold !text-xl mb-7 mt-9"><?php the_field( 'overview_subtitle' ); ?></p>
-			<p class="text-body max-w-[345px] xl:max-w-[450px]"><?php the_field( 'overview_description' ); ?></p>
+			<p class="text-body max-w-[345px] xl:max-w-[450px] md:pr-4 xl:pr-0"><?php the_field( 'overview_description' ); ?></p>
 		</div>
 	</div>
 </div>

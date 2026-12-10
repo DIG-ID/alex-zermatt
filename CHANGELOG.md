@@ -5,6 +5,13 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.2] - 2026-12-10
+
+### Changed
+
+- On tablet, the room description on the rooms page (/zimmer/) now keeps a
+  little space on its right, so it no longer runs right up to the room tabs.
+
 ## [1.3.1] - 2026-12-10
 
 ### Fixed

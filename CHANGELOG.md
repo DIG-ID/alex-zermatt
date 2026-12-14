@@ -5,6 +5,21 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.1] - 2026-12-14
+
+### Changed
+
+- The wedding page (Hochzeit) now matches the design on desktop, tablet and
+  mobile: the spacing between sections, the text widths and the image heights
+  were adjusted, the room image moved one column to the left on desktop, and
+  on tablet and mobile the room photo now comes before its text.
+- On tablet, the Alex Grill text now sits on the left and its title on the
+  right, and the decoration title now comes before its text.
+- The line under the side subtitles (for example "Unsere Räumlichkeiten") now
+  always sits 44px below the text, also when the subtitle runs over two lines.
+  This also moves the line a few pixels on the Le Jardin, Lounge & Bar and
+  Bodega pages.
+
 ## [1.5.0] - 2026-12-14
 
 ### Added

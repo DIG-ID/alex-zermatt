@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.0] - 2026-12-14
+
+### Added
+
+- An optional button under the wedding text on the Bankette page. It comes
+  from a new `wedding_link` link field and only shows once that field is
+  filled in; until then the section looks exactly as before.
+
 ## [1.3.2] - 2026-12-10
 
 ### Changed

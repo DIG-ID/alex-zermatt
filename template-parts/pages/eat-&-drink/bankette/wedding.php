@@ -8,6 +8,20 @@
 				<div class="col-span-2 xl:col-span-1 xl:pr-12 grid grid-cols-1 md:grid-cols-2 xl:block md:gap-4 xl:gap-9">
 					<p class="text-body mb-6 xl:mb-8"><?php the_field( 'wedding_description' ); ?></p>
 					<p class="text-body"><?php the_field( 'wedding_description_2' ); ?></p>
+					<?php
+					$link = get_field( 'wedding_link' );
+					if ( $link ) :
+						$link_url    = $link['url'];
+						$link_title  = $link['title'];
+						$link_target = $link['target'] ? $link['target'] : '_self';
+						?>
+						<?php // mr-16 leaves room for the arrow, which overhangs 56px to the right of the button. ?>
+						<span class="btn-wrapper block text-right xl:text-left mt-6 md:mt-0 xl:mt-8 mr-16 xl:mr-0">
+							<a class="btn btn--arrow-right" href="<?php echo esc_url( $link_url ); ?>" target="<?php echo esc_attr( $link_target ); ?>"><?php echo esc_html( $link_title ); ?></a>
+						</span>
+						<?php
+					endif;
+					?>
 				</div>
 			</div>
 

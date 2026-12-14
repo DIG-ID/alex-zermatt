@@ -15,10 +15,12 @@
 						$link_title  = $link['title'];
 						$link_target = $link['target'] ? $link['target'] : '_self';
 						?>
-						<?php // mr-16 leaves room for the arrow, which overhangs 56px to the right of the button. ?>
-						<span class="btn-wrapper block text-right xl:text-left mt-6 md:mt-0 xl:mt-8 mr-16 xl:mr-0">
-							<a class="btn btn--arrow-right" href="<?php echo esc_url( $link_url ); ?>" target="<?php echo esc_attr( $link_target ); ?>"><?php echo esc_html( $link_title ); ?></a>
-						</span>
+						<div class="md:col-start-2">
+							<?php // mr-16 leaves room for the arrow, which overhangs 56px to the right of the button. ?>
+							<span class="btn-wrapper block text-right xl:text-left mt-6 md:mt-0 xl:mt-8 mr-16 xl:mr-0">
+								<a class="btn btn--arrow-right" href="<?php echo esc_url( $link_url ); ?>" target="<?php echo esc_attr( $link_target ); ?>"><?php echo esc_html( $link_title ); ?></a>
+							</span>
+						</div>
 						<?php
 					endif;
 					?>

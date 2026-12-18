@@ -1,0 +1,92 @@
+// Feedback page: smiley options (repeater "feedback_items")
+.feedback-options
+  @apply grid grid-cols-1 md:grid-cols-3 gap-0 md:gap-4 xl:gap-9
+
+.feedback-option
+  @apply flex flex-col items-center justify-center gap-4 md:gap-9 py-6 md:py-8 text-blue transition-colors duration-300
+  &:hover,
+  &:focus-visible
+    @apply text-gold
+    .feedback-option__label
+      @apply underline underline-offset-4
+
+  // The uploaded icon is used as a mask, so it takes the link colour (blue, gold on hover)
+  &__icon
+    @apply block w-8 h-8 md:w-14 md:h-14 bg-current
+    -webkit-mask-image: var(--feedback-icon)
+    mask-image: var(--feedback-icon)
+    -webkit-mask-size: contain
+    mask-size: contain
+    -webkit-mask-repeat: no-repeat
+    mask-repeat: no-repeat
+    -webkit-mask-position: center
+    mask-position: center
+
+  &__label
+    @apply font-sans font-normal text-[10px] md:text-lg leading-4 md:leading-none tracking-[3.5px] md:tracking-[6.3px] uppercase whitespace-nowrap
+
+// Feedback form pages (e.g. Neutral): rating row + Contact Form 7 form
+.feedback-rating
+  @apply flex flex-col md:flex-row md:items-center gap-4 md:gap-8 mb-4 md:mb-9
+  &__value
+    @apply flex items-center gap-[18px]
+  &__icon
+    @apply block w-8 h-8 md:w-10 md:h-10 xl:w-[52px] xl:h-[52px]
+  &__text
+    @apply font-sans font-normal text-[10px] md:text-sm xl:text-lg text-blue leading-4 md:leading-none tracking-[3.5px] md:tracking-[4.9px] xl:tracking-[6.3px] uppercase
+
+.feedback-form__label
+  @apply block font-serif font-bold text-xs md:text-[20px] text-blue leading-[23px] tracking-[0.36px] md:tracking-[0.6px]
+
+.feedback-form
+  .wpcf7-form
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-x-5 md:gap-y-9 xl:gap-x-9
+  &__field
+    @apply flex flex-col gap-4
+    label
+      @apply feedback-form__label
+    &--full
+      @apply md:col-span-2
+  .wpcf7-form-control-wrap
+    @apply block
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea
+    @apply block w-full h-[73px] px-6 border border-blue rounded-none bg-transparent font-sans text-xs md:text-sm text-blue tracking-[0.42px] appearance-none
+    &:focus
+      @apply outline-none border-gold
+  textarea
+    @apply h-[123px] py-4 resize-none
+  // Privacy checkbox
+  &__acceptance
+    @apply md:col-span-2
+    .wpcf7-list-item
+      @apply m-0
+    label
+      @apply flex items-center gap-4 cursor-pointer
+    input[type="checkbox"]
+      @apply shrink-0 w-8 h-8 m-0 border border-blue rounded-none bg-transparent appearance-none cursor-pointer
+      &:checked
+        @apply bg-blue
+        box-shadow: inset 0 0 0 6px #fff
+    .wpcf7-list-item-label
+      @apply text-body
+  // Submit: same arrow as .btn--arrow-right, ending flush with the form's right edge
+  &__submit
+    @apply md:col-span-2 text-right mr-14
+    > span,
+    p
+      @apply inline-block
+  &__submit-btn
+    @extend .btn
+    @extend .btn--arrow-right
+    input[type="submit"]
+      @apply p-0 border-0 bg-transparent font-serif font-light text-sm md:text-base xl:text-xl text-current leading-normal tracking-[1.54px] uppercase cursor-pointer
+  .wpcf7-spinner
+    @apply absolute
+  .wpcf7-not-valid-tip
+    @apply mt-2 font-sans text-xs text-red-700
+  .wpcf7-response-output
+    // !important beats CF7's per-state colours (green sent, orange invalid, red failed)
+    @apply md:col-span-2 m-0 p-4 border !border-gold font-sans text-xs md:text-sm text-blue

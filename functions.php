@@ -321,6 +321,23 @@ add_filter( 'post_thumbnail_html', 'az_wrap_post_thumbnail_in_figure', 10, 5 );*
 add_filter( 'wpcf7_autop_or_not', '__return_false' );
 
 /**
+ * Allow a "rating" attribute on the CF7 shortcode, so one feedback form can be
+ * shared by the Neutral and Sad pages: [hidden rating default:shortcode_attr].
+ *
+ * @param array $out   Allowed shortcode attributes.
+ * @param array $pairs Default attributes.
+ * @param array $atts  Attributes passed to the shortcode.
+ * @return array
+ */
+function az_wpcf7_rating_shortcode_attr( $out, $pairs, $atts ) {
+	if ( isset( $atts['rating'] ) ) {
+		$out['rating'] = sanitize_text_field( $atts['rating'] );
+	}
+	return $out;
+}
+add_filter( 'shortcode_atts_wpcf7', 'az_wpcf7_rating_shortcode_attr', 10, 3 );
+
+/**
  * Disable WP Rocket's "Automatic Lazy Rendering" (content-visibility: auto).
  * It clips absolutely-positioned pseudo-elements that overflow their container
  * (e.g. the arrow/underline on .btn--arrow-right) on below-the-fold sections.

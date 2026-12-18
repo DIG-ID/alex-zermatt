@@ -82,7 +82,12 @@
     @extend .btn
     @extend .btn--arrow-right
     input[type="submit"]
-      @apply p-0 border-0 bg-transparent font-serif font-light text-sm md:text-base xl:text-xl text-current leading-normal tracking-[1.54px] uppercase cursor-pointer
+      @apply relative z-10 p-0 border-0 bg-transparent font-serif font-light text-sm md:text-base xl:text-xl text-current leading-normal tracking-[1.54px] uppercase cursor-pointer
+      // The arrow is the wrapper's ::after, so it isn't clickable. Grow the
+      // input's hit area over it (padding) without moving anything (equal
+      // negative margin): 3.5rem right overhang, arrow reaching ~85px left.
+      padding: 1rem 3.5rem 1rem 5.5rem
+      margin: -1rem -3.5rem -1rem -5.5rem
   .wpcf7-spinner
     @apply absolute
   .wpcf7-not-valid-tip

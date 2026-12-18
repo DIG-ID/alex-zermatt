@@ -98,3 +98,11 @@
   .wpcf7 form .wpcf7-response-output
     // !important beats CF7's per-state colours (green sent, orange invalid, red failed)
     @apply md:col-span-2 m-0 px-6 py-5 border !border-gold font-sans font-normal text-xs md:text-sm text-blue leading-6 tracking-[0.42px]
+  // Error states: red, same as the field error text
+  .wpcf7 form.invalid,
+  .wpcf7 form.unaccepted,
+  .wpcf7 form.failed,
+  .wpcf7 form.aborted,
+  .wpcf7 form.spam
+    .wpcf7-response-output
+      border-color: theme('colors.red.700') !important

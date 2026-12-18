@@ -88,8 +88,27 @@
       // negative margin): 3.5rem right overhang, arrow reaching ~85px left.
       padding: 1rem 3.5rem 1rem 5.5rem
       margin: -1rem -3.5rem -1rem -5.5rem
+  // Loading state: CF7 puts "submitting" on the form while sending. Its own
+  // spinner sits inside the submit wrapper (which must stay position: relative
+  // for the arrow), so hide it and draw our own, centred on the form.
   .wpcf7-spinner
-    @apply absolute
+    display: none
+  .wpcf7-form
+    @apply relative
+    > *
+      @apply transition-opacity duration-300
+    &::after
+      @apply absolute top-1/2 left-1/2 w-10 h-10 -mt-5 -ml-5 rounded-full border border-blue/20 border-t-blue opacity-0 invisible pointer-events-none transition-opacity duration-300
+      content: ""
+    &.submitting
+      > *
+        @apply opacity-30 pointer-events-none
+      &::after
+        @apply opacity-100 visible
+        animation: feedback-form-spin 0.8s linear infinite
+  @media (prefers-reduced-motion: reduce)
+    .wpcf7-form.submitting::after
+      animation-duration: 2.4s
   // Field error under each input
   .wpcf7-not-valid-tip
     @apply block mt-3 font-sans font-normal text-xs md:text-sm text-red-700 leading-5 tracking-[0.42px]
@@ -106,3 +125,7 @@
   .wpcf7 form.spam
     .wpcf7-response-output
       border-color: #dc3232 !important
+
+@keyframes feedback-form-spin
+  to
+    transform: rotate(360deg)

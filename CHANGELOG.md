@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.6] - 2026-12-18
+
+### Changed
+
+- While the feedback form is sending, a loading circle now shows in the middle
+  of the form and the form fades out until the answer comes back. The small
+  Contact Form 7 loader next to the send button is no longer shown.
+
 ## [1.6.5] - 2026-12-18
 
 ### Changed

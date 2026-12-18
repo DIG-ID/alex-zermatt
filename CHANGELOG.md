@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.4] - 2026-12-18
+
+### Fixed
+
+- The error text under the feedback form fields is back to the same red as
+  before 1.6.2, which is also the red of the error message box. Since 1.6.2 it
+  had been showing Contact Form 7's own, lighter red.
+
 ## [1.6.3] - 2026-12-18
 
 ### Changed

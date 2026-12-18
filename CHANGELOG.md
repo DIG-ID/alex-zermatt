@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.2] - 2026-12-18
+
+### Changed
+
+- The feedback form's error and confirmation messages now use the site's body
+  text style, and the message box lines up with the form fields, with the
+  same side padding and a 1px gold border.
+
 ## [1.6.1] - 2026-12-18
 
 ### Fixed

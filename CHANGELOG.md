@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.9] - 2026-12-21
+
+### Changed
+
+- The feedback form pages (Neutral and Unzufrieden) start closer to the top:
+  112px on mobile instead of 150px, 160px on tablet instead of 260px and
+  320px on desktop instead of 424px.
+
 ## [1.6.8] - 2026-12-21
 
 ### Fixed

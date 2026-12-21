@@ -5,6 +5,14 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.11] - 2026-12-21
+
+### Changed
+
+- The Neutral and Unzufrieden feedback form pages have their own top spacing
+  again: 144px on mobile, 256px on tablet and 424px on desktop. The smiley
+  page keeps the same top spacing as the Jobs page.
+
 ## [1.6.10] - 2026-12-21
 
 ### Changed

@@ -5,6 +5,15 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.7] - 2026-12-21
+
+### Fixed
+
+- On mobile, the feedback form's message box now sits 36px below the send
+  button instead of 16px, the same spacing as on tablet and desktop.
+- On tablet and desktop, the text in that message box keeps the same line
+  height as on mobile. Since 1.6.2 the lines had been sitting closer together.
+
 ## [1.6.6] - 2026-12-18
 
 ### Changed

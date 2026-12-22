@@ -5,6 +5,16 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.13] - 2026-12-22
+
+### Changed
+
+- On the wedding page (Hochzeit), the "Apéro auf der Terrasse" section no
+  longer has a photo or the "Unsere Räumlichkeiten" subtitle. The title now
+  sits above two text columns on desktop and tablet, and everything is stacked
+  on mobile. The text is split over two fields: the existing description
+  (left) and a new "raumlichkeiten_description_right" field (right).
+
 ## [1.6.12] - 2026-12-22
 
 ### Changed

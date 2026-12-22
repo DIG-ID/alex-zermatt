@@ -11,8 +11,8 @@ if ( have_posts() ) :
 			do_action( 'before_post_content' );
 				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/intro' );
 				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/raumlichkeiten' );
-				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/party' );
 				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/decoration' );
+				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/party' );
 				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/gallery' );
 				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/zimmer' );
 				get_template_part( 'template-parts/pages/eat-&-drink/hochzeit/spa' );

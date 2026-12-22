@@ -5,6 +5,13 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.14] - 2026-12-22
+
+### Changed
+
+- On the feedback form pages, the privacy checkbox now shows a thin blue cross
+  when ticked, instead of a filled square.
+
 ## [1.6.13] - 2026-12-22
 
 ### Changed

@@ -27,6 +27,14 @@
 .text-body
   @apply font-sans font-normal text-xs md:text-sm text-blue tracking-[0.42px] break-words hyphens-auto
   line-height: 1.75rem !important
+  // Lists from WYSIWYG fields: bullet hangs on the left, wrapped lines align with the text
+  ul
+    @apply my-7 first:mt-0 last:mb-0
+  li
+    @apply relative pl-4
+    &::before
+      @apply absolute left-0 top-0
+      content: "•"
 
 .text-bigger
   @apply font-sans text-sm md:text-base xl:text-[22px] text-blue leading-6 tracking-[0.42px] break-words hyphens-auto

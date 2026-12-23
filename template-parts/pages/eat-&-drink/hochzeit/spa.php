@@ -15,7 +15,7 @@
 					<h3 class="title-xl mb-6 md:mb-0 xl:mb-16"><?php the_field( 'spa_title' ); ?></h3>
 				</div>
 				<div class="col-span-1 md:col-span-4 xl:col-span-3">
-					<p class="text-body mb-12 md:mb-8 xl:mb-16"><?php the_field( 'spa_description' ); ?></p>
+					<div class="text-body mb-12 md:mb-8 xl:mb-16"><?php the_field( 'spa_description' ); ?></div>
 				</div>
 				<?php
 				$stay_link = get_field( 'spa_link' );

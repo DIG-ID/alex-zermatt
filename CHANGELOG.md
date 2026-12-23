@@ -5,6 +5,19 @@ All notable changes to this theme are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.16] - 2026-12-23
+
+### Changed
+
+- Bullet lists in body text (from WYSIWYG fields) now show a small bullet, and
+  wrapped lines line up with the text rather than starting under the bullet.
+  The list has a blank line of space above and below it.
+
+### Fixed
+
+- On the wedding page (Hochzeit), the spa section's text keeps the normal body
+  text size and line height when the description field is a WYSIWYG field.
+
 ## [1.6.15] - 2026-12-22
 
 ### Changed

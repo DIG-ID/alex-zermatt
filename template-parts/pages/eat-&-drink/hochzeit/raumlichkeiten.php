@@ -26,7 +26,8 @@
 		<div class="col-span-1 md:col-span-8 xl:col-span-3 px-7 md:px-0">
 			<div class="grid grid-cols-2 xl:grid-cols-1 md:gap-4 xl:gap-9">
 				<div class="col-span-2 md:col-span-1 md:order-2 xl:order-none">
-					<h2 class="title-overline__horizontal--right title-overline--xl text-end !hidden !invisible xl:!block xl:!visible"><?php the_field( 'raumlichkeiten_subtitle_2' ); ?></h2>
+					<!-- Desktop copy of the overline above: a div, so the page has one "Räumlichkeiten" heading -->
+					<div class="title-overline__horizontal--right title-overline--xl text-end !hidden !invisible xl:!block xl:!visible"><?php the_field( 'raumlichkeiten_subtitle_2' ); ?></div>
 					<h3 class="title-xl mb-6 md:mb-0 xl:mb-7"><?php the_field( 'raumlichkeiten_title_2' ); ?></h3>
 				</div>
 				<div class="col-span-2 md:col-span-1 md:order-1 xl:order-none">
